@@ -5,4 +5,4 @@ WORKDIR /app
 ENV LOG_LEVEL=info
 COPY README.md .
 COPY Makefile .
-CMD ["bash","-lc","jq -n ."]
+CMD ["bash","-lc","echo ready; jq -n ."]
