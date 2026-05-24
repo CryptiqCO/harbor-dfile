@@ -1,3 +1,4 @@
 ﻿.PHONY: image
 image:
-	docker build -t harbor-dfile .
+	DOCKER_BUILDKIT=1 docker build -t harbor-dfile .
+
